@@ -31,4 +31,7 @@ jobs:
 
       - name: Run tests
         run: |
+          # Add root folder to PYTHONPATH so tests can find app.py
+          export PYTHONPATH=$PYTHONPATH:$(pwd)
           pytest -v
+
